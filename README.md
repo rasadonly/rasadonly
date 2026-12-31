@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A2540,50:0E3A5D,100:155E8A&height=180&section=header&text=Prasad%20Ghanwat&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Forward%20Deployed%20Engineer%20%7C%20Full%20Stack%20Developer&descSize=20&descAlignY=58" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=Trainee+FDE+%40+Eversana+India;Builder+of+LinkToEpub+%E2%80%94+408+websites+supported;Java+%7C+Python+%7C+React+%7C+Node.js;I+ship+products+people+actually+use" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=Forward+Deployed+Engineer;Builder+of+LinkToEpub+%E2%80%94+408+websites+supported;Java+%7C+Python+%7C+React+%7C+Node.js;I+ship+products+people+actually+use" alt="Typing SVG" />
 
 ![B.Tech CSE](https://img.shields.io/badge/B.Tech_CSE--SE-ADYPU_Pune_2026-0A2540?style=flat-square&logo=graduation-cap&logoColor=white)
 ![CGPA](https://img.shields.io/badge/CGPA-7.56%2F10-155E8A?style=flat-square)
@@ -22,11 +22,11 @@
 
 ## About Me
 
-I'm Prasad Ghanwat, a software engineer based in Pune. I graduated in 2026 with a B.Tech in Computer Science (Software Engineering) from Ajeenkya DY Patil University, and I'm now a **Trainee Forward Deployed Engineer at Eversana India**, building software with the team and learning how enterprise and healthcare systems work in practice.
+I'm Prasad Ghanwat, a software engineer based in Pune. I graduated in 2026 with a B.Tech in Computer Science (Software Engineering) from Ajeenkya DY Patil University, and I'm now working as a **Forward Deployed Engineer trainee**, building software with the team and learning how enterprise systems work in practice.
 
 Outside work, I built and run **[LinkToEpub](https://linktoepub.com)** — it converts web novels into EPUB files for e-readers, supports **408 websites**, and holds **56,000+ books** in its community library, with real use every day. I handle all of it myself: frontend, backend, the parser for each site, and deployment. Keeping a live product running has taught me more than any course did.
 
-My path so far: **SK Bit** taught me Java + JavaScript, **Nirvaa** taught me SQL + cloud deployment, and **Eversana** is teaching me React + MongoDB.
+My path so far: **SK Bit** taught me Java + JavaScript, **Nirvaa** taught me SQL + cloud deployment, and my **current role** is teaching me React + MongoDB.
 
 ---
 
