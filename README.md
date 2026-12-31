@@ -106,8 +106,8 @@ My path so far: **SK Bit** taught me Java + JavaScript, **Nirvaa** taught me SQL
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=rasadonly&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0A2540" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rasadonly&layout=compact&theme=tokyonight&hide_border=true&bg_color=0A2540" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rasadonly&theme=tokyonight" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rasadonly&theme=tokyonight" height="165" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=rasadonly&theme=tokyonight&hide_border=true&background=0A2540" />
 
