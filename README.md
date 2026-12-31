@@ -75,9 +75,9 @@ My path so far: **SK Bit** taught me Java + JavaScript, **Nirvaa** taught me SQL
 | **Catalog** | Multiple complete series published, 235+ subscribers and growing |
 | **Runs on** | Hugging Face Space, fully checkpointed per part |
 
-### 🎙️ Self-Hosted Neural TTS on Lightweight Platforms
+### 🎙️ [Self-Hosted Neural TTS](https://tts-b.vercel.app) — Live on Vercel
 
-> Got a full neural text-to-speech engine running on frontend-first / lightweight deployment platforms — the kind of place TTS normally doesn't fit.
+> Got a full neural text-to-speech engine running live on Vercel — a frontend-first platform where TTS normally doesn't fit. Try it: [tts-b.vercel.app](https://tts-b.vercel.app)
 
 | Attribute | Detail |
 | --- | --- |
