@@ -77,7 +77,7 @@ My path so far: **SK Bit** taught me Java + JavaScript, **Nirvaa** taught me SQL
 
 ### 🎙️ [Self-Hosted Neural TTS](https://tts-b.vercel.app) — Live on Vercel
 
-> Got a full neural text-to-speech engine running live on Vercel — a frontend-first platform where TTS normally doesn't fit. Try it: [tts-b.vercel.app](https://tts-b.vercel.app)
+> Got a full neural text-to-speech engine running live on Vercel — a frontend-first platform where TTS normally doesn't fit. **No separate backend server needed:** the voice model runs inside the deployment itself. Other TTS sites make you wait while models load; this one generates a paragraph of speech in about 3 seconds. Try it: [tts-b.vercel.app](https://tts-b.vercel.app)
 
 | Attribute | Detail |
 | --- | --- |
