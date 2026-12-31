@@ -75,9 +75,30 @@ My path so far: **SK Bit** taught me Java + JavaScript, **Nirvaa** taught me SQL
 | **Catalog** | Multiple complete series published, 235+ subscribers and growing |
 | **Runs on** | Hugging Face Space, fully checkpointed per part |
 
+### 🎙️ Self-Hosted Neural TTS on Lightweight Platforms
+
+> Got a full neural text-to-speech engine running on frontend-first / lightweight deployment platforms — the kind of place TTS normally doesn't fit.
+
+| Attribute | Detail |
+| --- | --- |
+| **Engine** | Piper neural TTS (ONNX) + phonemizer, pure Node.js server |
+| **Extra** | Emotion detection (DistilRoBERTa ONNX) so narration matches the mood of the text |
+| **Trick** | Models baked into the build / fetched at startup, CPU-only inference — no GPU, no heavy backend |
+| **Why it matters** | Voice generation without paying per-character API bills |
+
 ### 📈 Grid Trading Bot
 
 > Automated grid-trading bot. Copyright registered (LD-20260186391).
+
+---
+
+## Achievements
+
+- 📚 **LinkToEpub** — live product, 408 websites supported, 56,000+ books in the community library, real daily users
+- 🎙️ **Neural TTS on lightweight platforms** — Piper ONNX + emotion detection running CPU-only where TTS normally doesn't fit
+- 🎧 **Webtoon Audio** — automated EPUB-to-audiobook pipeline publishing complete series on YouTube
+- 📈 **Grid Trading Bot** — copyright registered (LD-20260186391)
+- 🎓 **B.Tech CSE-SE, ADYPU Pune 2026** — CGPA 7.56/10, First Class, zero backlogs
 
 ---
 
