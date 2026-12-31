@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A2540,50:0E3A5D,100:155E8A&height=180&section=header&text=Prasad%20Ghanwat&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Forward%20Deployed%20Engineer%20%7C%20Full%20Stack%20Developer&descSize=20&descAlignY=58" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A2540,50:0E3A5D,100:155E8A&height=180&section=header&text=Prasad%20Ghanwat&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Trainee%20Forward%20Deployed%20Engineer%20%7C%20Full%20Stack%20Developer&descSize=20&descAlignY=58" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=Forward+Deployed+Engineer;Builder+of+LinkToEpub+%E2%80%94+408+websites+supported;Java+%7C+Python+%7C+React+%7C+Node.js;I+ship+products+people+actually+use" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=Trainee+Forward+Deployed+Engineer;Builder+of+LinkToEpub+%E2%80%94+408+websites+supported;Java+%7C+Python+%7C+React+%7C+Node.js;I+ship+products+people+actually+use" alt="Typing SVG" />
 
 ![B.Tech CSE](https://img.shields.io/badge/B.Tech_CSE--SE-ADYPU_Pune_2026-0A2540?style=flat-square&logo=graduation-cap&logoColor=white)
 ![CGPA](https://img.shields.io/badge/CGPA-7.56%2F10-155E8A?style=flat-square)
@@ -13,7 +13,6 @@
 [![YouTube](https://img.shields.io/badge/Webtoon_Audio-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@webtoonaudio)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=rasadonly&color=155E8A&style=flat-square&label=Profile+Views)
-![Followers](https://img.shields.io/github/followers/rasadonly?style=flat-square&color=0A2540&label=Followers)
 ![Stars](https://img.shields.io/github/stars/rasadonly?style=flat-square&color=38BDF8&label=Stars)
 
 </div>
@@ -26,7 +25,7 @@ I'm Prasad Ghanwat, a software engineer based in Pune. I graduated in 2026 with 
 
 Outside work, I built and run **[LinkToEpub](https://linktoepub.com)** — it converts web novels into EPUB files for e-readers, supports **408 websites**, and holds **56,000+ books** in its community library, with real use every day. I handle all of it myself: frontend, backend, the parser for each site, and deployment. Keeping a live product running has taught me more than any course did.
 
-My path so far: **SK Bit** taught me Java + JavaScript, **Nirvaa** taught me SQL + cloud deployment, and my **current role** is teaching me React + MongoDB.
+My path so far: **SK Bit** (Oct 2025–Mar 2026) — built an auto-garage website with online appointment booking; **Nirvaa** (Mar–Jun 2026) — SQL and cloud deployment work; **current role** (Dec 2026–present) — React and MongoDB in a Forward Deployed Engineer traineeship.
 
 ---
 
@@ -88,7 +87,7 @@ My path so far: **SK Bit** taught me Java + JavaScript, **Nirvaa** taught me SQL
 
 ### 📈 Grid Trading Bot
 
-> Automated grid-trading bot. Copyright registered (LD-20260186391).
+> Automated grid-trading bot built in Python. Copyright registered (LD-20260186391); co-author/co-owner.
 
 ---
 
@@ -99,6 +98,7 @@ My path so far: **SK Bit** taught me Java + JavaScript, **Nirvaa** taught me SQL
 - 🎧 **Webtoon Audio** — automated EPUB-to-audiobook pipeline publishing complete series on YouTube
 - 📈 **Grid Trading Bot** — copyright registered (LD-20260186391)
 - 🎓 **B.Tech CSE-SE, ADYPU Pune 2026** — CGPA 7.56/10, First Class, zero backlogs
+- ☁️ **Certifications** — Oracle Cloud Infrastructure and AWS re/Start Graduate
 
 ---
 
